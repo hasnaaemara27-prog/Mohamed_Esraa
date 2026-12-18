@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#260d17"><title>محمد و إسراء | دعوة زفاف</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&display=swap');
+:root{--wine:#421522;--deep:#1b0a10;--gold:#d9bd85;--cream:#f5eadb}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--deep);color:var(--cream);font-family:Cairo,Arial,sans-serif;overflow-x:hidden}
+#snow{position:fixed;inset:0;pointer-events:none;z-index:20;opacity:.82}
+.opening{position:fixed;inset:0;z-index:50;display:grid;place-items:center;background:radial-gradient(ellipse,#735244 0,#321b1d 52%,#14090d 100%);transition:opacity 1s,visibility 1s}
+.opening.hide{opacity:0;visibility:hidden;pointer-events:none}
+.envelope{position:relative;width:min(88vw,440px);height:min(88vh,780px);aspect-ratio:864/1536;background:url('assets/photo_01.jpg') center/100% 100% no-repeat;box-shadow:0 30px 90px #000b;border-radius:5px;overflow:hidden;perspective:1200px}
+.envelope:after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 28px #7c604233;pointer-events:none}
+.door{position:absolute;inset:0 50% 0 0;width:50%;background-image:url('assets/photo_02.jpg');background-size:200% 100%;background-position:left center;z-index:2;transform-origin:right center;transition:transform 1.35s cubic-bezier(.2,.72,.15,1),opacity 1.2s}
+.door.right{inset:0 0 0 50%;background-position:right center;transform-origin:left center}
+.opening.open .door.left{transform:rotateY(-112deg);opacity:.1}
+.opening.open .door.right{transform:rotateY(112deg);opacity:.1}
+/* Reference-matched sculpted burgundy wax seal with the supplied gold monogram */
+.seal{position:absolute;z-index:5;left:50%;top:51%;transform:translate(-50%,-50%);width:clamp(132px,34vw,158px);aspect-ratio:1;border:0;padding:0;background:transparent;box-shadow:none;display:grid;place-items:center;cursor:pointer;isolation:isolate;}
+.seal:before,.seal:after{content:none;display:none;}
+.seal img{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 8px 9px #16070d99);}
+.seal-caption{display:none}
+.names{display:flex;align-items:center;justify-content:center;gap:10px;direction:ltr;margin:10px auto;max-width:490px;position:relative}
+.names .name-lockup{width:40%;height:138px;display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0}
+.names .name-lockup img{width:100%;height:128px;object-fit:contain;filter:drop-shadow(0 2px 4px #0008)}
+.names .english-name{display:none}
+.names .amp{font:italic 34px Georgia,serif;color:var(--gold);flex:0 0 auto}
+@media(max-width:500px){.names{gap:4px;flex-wrap:nowrap}.names .name-lockup{width:40%;height:112px}.names .name-lockup img{height:106px}.names .english-name{display:none}.names .amp{font-size:30px}}
+
+.opening.open .seal{animation:sealbreak .55s forwards}
+@keyframes sealbreak{to{transform:translate(-50%,-50%) scale(1.5) rotate(18deg);opacity:0}}}
+.hint{position:absolute;top:12vh;color:#4d0707;font-size:13px;letter-spacing:.4px;text-shadow:0 2px 8px #000;text-align:center}
+main{opacity:0;visibility:hidden;transition:opacity 1s}main.visible{opacity:1;visibility:visible}
+.hero{min-height:100svh;display:grid;place-items:center;padding:32px 15px;background:linear-gradient(#210b15a8,#1a0811d9),url('assets/photo_01.png') center 32%/cover no-repeat}
+.hero-card{width:min(100%,620px);text-align:center;padding:24px 16px 32px;background:linear-gradient(180deg,#2c101bc9,#1b0912ed);border:1px solid #c6a66d;box-shadow:0 20px 70px #0009;position:relative}
+.hero-card:before{content:"";position:absolute;inset:8px;border:1px solid #c6a66d66;pointer-events:none}
+.kicker{font:16px Amiri,serif;color:var(--gold);position:relative}
+.couple-photo{display:block;width:min(80%,380px);height:min(54vh,470px);object-fit:cover;object-position:center 30%;margin:18px auto 14px;border:3px solid var(--gold);padding:5px;border-radius:46% 46% 12px 12px;background:#32141d;box-shadow:0 10px 30px #0009}
+.names{display:flex;flex-wrap:nowrap;align-items:center;justify-content:center;gap:10px;direction:rtl;margin:10px auto;max-width:490px;position:relative}
+.names img{width:40%;height:128px;object-fit:contain;filter:drop-shadow(0 2px 4px #0008)}
+.names .amp{font:italic 34px Georgia,serif;color:var(--gold);flex:0 0 auto}
+.date{font:16px Cairo,sans-serif;letter-spacing:3px;color:#f0dcb7;margin-top:14px;position:relative}
+.scroll{color:var(--gold);font-size:12px;margin-top:18px}
+section{padding:60px 18px;text-align:center}.paper{background:linear-gradient(135deg,#f6eee2,#e8d9c4);color:#3b2028}
+.section-inner{max-width:900px;margin:auto}.eyebrow{font-size:11px;letter-spacing:3px;color:#a27b50}.title{font:36px Amiri,serif;color:#562035;margin:10px 0 25px}.dark{background:radial-gradient(ellipse at top,#61283b,#240d16 72%);color:var(--cream)}.dark .title{color:var(--gold)}
+.welcome{font:22px/2 Amiri,serif;max-width:720px;margin:auto}.signature{font:26px Amiri,serif;margin-top:18px;color:#9a7049}
+.child-photo{display:block;width:min(88%,620px);max-height:650px;object-fit:contain;margin:22px auto 0;border:1px solid #d5b77c;padding:7px;background:#f4e7d7;box-shadow:0 18px 45px #0007}
+.venue-photo{width:min(100%,780px);max-height:470px;object-fit:cover;border:7px solid #f2e5d1;outline:1px solid var(--gold);box-shadow:0 18px 45px #0008}
+.venue-text{font:22px/1.9 Amiri,serif;margin-top:18px}.map{display:inline-block;margin-top:18px;padding:10px 24px;border:1px solid var(--gold);color:var(--gold);text-decoration:none}
+.clock{width:112px;height:112px;border:2px solid var(--gold);border-radius:50%;margin:0 auto 20px;position:relative;box-shadow:0 0 0 7px #c6a66d20,inset 0 0 0 4px #c6a66d22}
+.clock:before{content:"";position:absolute;width:3px;height:35px;background:var(--gold);left:53px;top:18px;border-radius:3px}.clock:after{content:"";position:absolute;width:29px;height:3px;background:var(--gold);left:54px;top:54px;transform:rotate(35deg);transform-origin:left}
+.waiting{font:34px Amiri,serif;color:var(--gold);margin:8px 0 24px}
+.countdown{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.unit{min-width:78px;padding:13px 8px;border:1px solid #b58d59;background:#ffffff09}.unit b{display:block;font-size:27px;color:var(--gold)}.unit small{font-size:11px}
+footer{text-align:center;padding:42px 16px;background:#13070b;color:#d4b985;font:24px Amiri,serif}
+@media(max-width:500px){.hero-card{padding:22px 8px}.couple-photo{height:48vh;width:83%}.names{gap:4px;flex-wrap:nowrap}.names img{width:40%;height:106px}.title{font-size:31px}.welcome{font-size:20px}.envelope{width:min(90vw,400px);height:min(82vh,710px)}}
+.calendar-section{padding-top:34px;padding-bottom:60px}.calendar-card{max-width:460px;margin:0 auto;padding:22px 18px;border:1px solid #b58d59;background:linear-gradient(145deg,#35121f,#1b0a10);box-shadow:0 15px 45px #0006}.calendar-heading{display:flex;justify-content:center;align-items:baseline;gap:12px;color:var(--gold);font:28px Amiri,serif;margin-bottom:18px}.calendar-heading b{font:16px Cairo,sans-serif;letter-spacing:3px}.calendar-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;direction:rtl}.calendar-weekdays{margin-bottom:9px;color:#cdb68c;font-size:11px}.calendar-weekdays span{padding:6px 0}.calendar-days span,.calendar-days i,.calendar-days strong{display:grid;place-items:center;min-height:39px;font-size:13px;color:#f5eadb}.calendar-days i{min-height:39px}.calendar-days strong{width:34px;height:34px;min-height:34px;margin:auto;border-radius:50%;background:var(--gold);color:#2a1018;font-weight:700;box-shadow:0 0 0 3px #d9bd8540}.calendar-note{margin-top:18px;padding-top:14px;border-top:1px solid #b58d5966;color:var(--gold);font:18px Amiri,serif}@media(max-width:500px){.calendar-card{padding:18px 10px}.calendar-grid{gap:2px}.calendar-days span,.calendar-days i{min-height:34px}.calendar-days strong{width:31px;height:31px;min-height:31px}.calendar-weekdays{font-size:10px}}
+</style></head>
+<body>
+<canvas id="snow"></canvas>
+<div class="opening" id="opening">
+  <div class="envelope" aria-label="ظرف دعوة عاجي منقوش">
+    <div class="door left"></div><div class="door right"></div>
+    <button class="seal" id="seal" aria-label="اضغطي على ختم الشمع لفتح الظرف">
+      <img src="assets/photo_02.png" alt="ختم شمع خمري بحروف ذهبية متداخلة">
+    </button>
+  </div>
+  <div class="hint">اضغطي على ختم الشمع لفتح الدعوة</div>
+</div>
+<audio id="song" src="assets/music.mp3" preload="auto" playsinline></audio>
+<main id="main">
+<header class="hero"><div class="hero-card">
+  <div class="kicker">بِسْمِ اللهِ نَبْدَأُ حِكَايَةً جَدِيدَة</div>
+  <img class="couple-photo" src="assets/photo_03.png" alt="محمد و إسراء">
+  <div class="names">
+    <div class="name-lockup name-mohammed"><img src="assets/photo_04.png" alt="محمد"></div>
+    <span class="amp">&amp;</span>
+    <div class="name-lockup name-esraa"><img src="assets/photo_05.png" alt="إسراء"></div>
+  </div>
+  <div class="date">30 · 12 · 2026 &nbsp; | &nbsp; 8:00 PM</div><div class="scroll">↓ تفاصيل ليلتنا ↓</div>
+</div></header>
+<section class="paper"><div class="section-inner"><div class="eyebrow">WITH LOVE</div><h2 class="title">ليلتنا تكتمل بكم</h2>
+<p class="welcome">هناك لحظات تزداد جمالًا حين نتشاركها مع من نحب، وهذه الليلة واحدة منها.<br>يسعدنا أن تكونوا بالقرب منا، لتشاركونا فرحتنا وتكونوا شهودًا على بداية حكاية جديدة، نرجو أن يملأها الله بالمودة والسعادة.<br>وجودكم يعني لنا الكثير.</p><div class="signature">محمد و إسراء</div></div></section>
+<section class="dark"><div class="section-inner"><div class="eyebrow">A LITTLE MEMORY</div><h2 class="title">صورة من الطفولة</h2><img class="child-photo" src="assets/photo_06.png" alt="صورة الطفولة لمحمد وإسراء"></div></section>
+<section class="dark"><div class="section-inner"><div class="eyebrow">THE VENUE<div class="section-inner"><div class="clock"></div><div class="waiting">هنا هنستناكم</div></div><h2 class="title">قاعة فرحتي</h2><img class="venue-photo" src="assets/photo_03.jpg" alt="قاعة فرحتي"><div class="venue-text">مجمع ياقوت – أمام المستشفى العام<br>أسفل الكوبري الدولي – دمنهور</div><a class="map" href="https://maps.app.goo.gl/NEB3oGUZ6ChQCixE7" target="_blank" rel="noopener">الموقع على الخريطة ↗</a></div></section>
+<section class="dark"><div class="eyebrow">COUNTING THE MOMENTS</div><h2 class="title">لم يتبقَّ على فرحتنا</h2><div class="countdown" id="countdown"><div class="unit"><b id="d">--</b><small>يوم</small></div><div class="unit"><b id="h">--</b><small>ساعة</small></div><div class="unit"><b id="m">--</b><small>دقيقة</small></div><div class="unit"><b id="s">--</b><small>ثانية</small></div></div></div></section>
+
+<section class="dark calendar-section"><div class="section-inner"><div class="eyebrow">SAVE THE DATE</div><h2 class="title">موعد فرحتنا</h2><div class="calendar-card" aria-label="تقويم ديسمبر 2026"><div class="calendar-heading"><span>ديسمبر</span><b>2026</b></div><div class="calendar-grid calendar-weekdays"><span>الأحد</span><span>الإثنين</span><span>الثلاثاء</span><span>الأربعاء</span><span>الخميس</span><span>الجمعة</span><span>السبت</span></div><div class="calendar-grid calendar-days"><i></i><i></i><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span><span>29</span><strong aria-label="يوم الفرح">30</strong><span>31</span></div><div class="calendar-note">الأربعاء · 30 ديسمبر · الساعة 8 مساءً</div></div></div></section>
+<footer>وجودكم فرحتنا… وبكم تكتمل ليلتنا<br>
+</main>
+<script>
+const opening=document.getElementById('opening'),main=document.getElementById('main'),song=document.getElementById('song'),seal=document.getElementById('seal');
+let opened=false;
+seal.addEventListener('click',()=>{
+ if(opened)return; opened=true;
+ // play() is invoked directly inside the seal's trusted click gesture
+ song.volume=.9; song.currentTime=0; const playback=song.play();
+ if(playback&&playback.catch)playback.catch(err=>console.warn('Browser blocked audio playback',err));
+ opening.classList.add('open');
+ setTimeout(()=>{opening.classList.add('hide');main.classList.add('visible');},850);
+},{once:true});
+const target=new Date('2026-12-30T20:00:00+02:00').getTime();
+function tick(){const diff=target-Date.now();if(diff<=0){document.getElementById('countdown').innerHTML='<div style="font:30px Amiri;color:#e4c58e">TODAY IS THE DAY!</div>';return}
+const vals=[Math.floor(diff/86400000),Math.floor(diff/3600000)%24,Math.floor(diff/60000)%60,Math.floor(diff/1000)%60];
+['d','h','m','s'].forEach((id,i)=>document.getElementById(id).textContent=String(vals[i]).padStart(2,'0'))}tick();setInterval(tick,1000);
+const c=document.getElementById('snow'),ctx=c.getContext('2d');let leaves=[];
+function resize(){c.width=innerWidth*devicePixelRatio;c.height=innerHeight*devicePixelRatio;ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);leaves=Array.from({length:24},()=>({x:Math.random()*innerWidth,y:Math.random()*innerHeight,size:5+Math.random()*7,speed:.55+Math.random()*.8,drift:.35+Math.random()*.7,phase:Math.random()*Math.PI*2,spin:(Math.random()-.5)*.035,angle:Math.random()*Math.PI,alpha:.35+Math.random()*.35}))}
+function drawLeaf(f){ctx.save();ctx.translate(f.x,f.y);ctx.rotate(f.angle);ctx.scale(1,.72);ctx.beginPath();ctx.moveTo(0,-f.size);ctx.bezierCurveTo(f.size*.95,-f.size*.45,f.size*.95,f.size*.55,0,f.size);ctx.bezierCurveTo(-f.size*.95,f.size*.55,-f.size*.95,-f.size*.45,0,-f.size);ctx.closePath();ctx.fillStyle=`rgba(111,20,42,${f.alpha})`;ctx.fill();ctx.beginPath();ctx.moveTo(0,-f.size*.78);ctx.lineTo(0,f.size*.78);ctx.strokeStyle=`rgba(205,126,130,${f.alpha*.55})`;ctx.lineWidth=.65;ctx.stroke();ctx.restore()}
+function fallLeaves(){ctx.clearRect(0,0,innerWidth,innerHeight);for(const f of leaves){drawLeaf(f);f.y+=f.speed;f.x+=Math.sin(f.y/52+f.phase)*f.drift;f.angle+=f.spin;if(f.y>innerHeight+20){f.y=-20;f.x=Math.random()*innerWidth}}requestAnimationFrame(fallLeaves)}
+addEventListener('resize',resize);resize();fallLeaves();
+</script></body></html>
